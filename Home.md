@@ -1,3 +1,3 @@
 Welcome to the llmaven wiki!
 
-- [Fine Tuning]
+- [Fine tuning use cases](Fine-tuning-use-cases)
