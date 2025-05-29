@@ -16,7 +16,7 @@ LLMaven empowers research teams to:
 ## 🗺️ Wiki Overview
 
 📄 [Getting Started]()
-Set up your development environment and run your first agent.
+Set up your development/deployment environment and run the LLMaven platform.
 
 🧩 [Architecture Overview]()
 Understand the components of LLMaven, including MCP, A2A, and Agent Interfaces.
