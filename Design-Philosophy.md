@@ -6,7 +6,7 @@ Welcome to the design philosophy for **LLMaven**—a platform (not just a framew
 
 LLMaven is founded on **eight design principles** that guide every decision, from high-level architecture to individual agent behavior. These are not abstract ideals—they are practical standards derived from real research needs and software engineering practices.
 
-## 1. Human-Centered, Purpose-Driven Design
+## 1. 🧭 Human-Centered, Purpose-Driven Design
 
 LLMaven is a platform created for **researchers**, not for LLM novelty. Everything in the system starts from a question:
 
@@ -18,7 +18,7 @@ From flexible UI integrations like OpenWebUI to human-in-the-loop features and o
 * **Supervisor Agent** enables human-style planning and oversight.
 * **Grafana and LogFire dashboards** ensure transparency for sysadmins and researchers alike.
 
-## 2. Composable, Modular Architecture
+## 2. 🧩 Composable, Modular Architecture
 
 LLMaven isn’t a monolith. It’s a platform of interchangeable parts:
 
@@ -32,7 +32,7 @@ This modularity means:
 * MCPs can be extended to support new data types.
 * Researchers can plug in their own pipelines without touching the core logic.
 
-## 3. Opinionated but Extensible
+## 3. 🎛️ Opinionated but Extensible
 
 LLMaven makes strong design choices:
 
@@ -48,7 +48,7 @@ But we also ensure escape hatches:
 
 You get a clear path to productivity, without hitting a wall when your use case is unique.
 
-## 4. Reproducibility by Default
+## 4. 🔁 Reproducibility by Default
 
 Scientific software demands reproducibility:
 
@@ -57,7 +57,7 @@ Scientific software demands reproducibility:
 * Agents communicate using typed protocols (e.g., Graffiti MCP, Cypher MCP) that enforce structure and traceability.
 * **Containerization** ensures that every deployment is self-contained and reproducible anywhere—locally or in the cloud.
 
-## 5. Guardrails Before Glamour
+## 5. 🛡️ Guardrails Before Glamour
 
 Before showcasing fancy AI capabilities, LLMaven ensures its outputs are safe, valid, and useful:
 
@@ -68,7 +68,7 @@ Before showcasing fancy AI capabilities, LLMaven ensures its outputs are safe, v
 
 These features reflect the reality that AI is not always right—especially in high-stakes, high-rigor contexts like science.
 
-## 6. Infrastructure as Product
+## 6. 🏗️ Infrastructure as Product
 
 Your developer experience is our product:
 
@@ -78,7 +78,7 @@ Your developer experience is our product:
 
 No proprietary lock-in. No tangled monoliths. Just tools that work.
 
-## 7. Strategic Technical Debt
+## 7. 💡 Strategic Technical Debt
 
 LLMaven embraces rapid prototyping but keeps a clear boundary between MVP shortcuts and long-term architecture:
 
@@ -88,7 +88,7 @@ LLMaven embraces rapid prototyping but keeps a clear boundary between MVP shortc
 
 Everything is designed to scale—but we start lean to validate utility.
 
-## 8. Science-Aware Abstractions
+## 8. 🔬 Science-Aware Abstractions
 
 LLMaven models the structure of research:
 
