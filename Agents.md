@@ -1,3 +1,12 @@
+## Agents are just graphs.
+Viewing Al agents as graphs provides a powerful mental model for designing systems. This approach breaks down complex agents into interconnected nodes, each with specific responsibilities. By thinking in graphs, we can:
+
+* Modularize functionality for better maintenance
+* Scale complexity through simple component connections
+* Improve resilience with explicit error handling paths
+* Enable transparency by making information flow visible
+
+This is how you can design complex systems with ease (when necessary).
 
 ## Node Types
 
@@ -35,3 +44,12 @@
 **Purpose:** Brings humans into the loop for clarification or decisions
 **Examples:** Confirmations, clarification requests, approvals
 **Why it's useful:** Leverages human judgment for critical situations where Al might not be sufficient.
+
+## Building with the Blueprint
+When designing agents as graphs:
+
+1. Start simple, then add complexity as needed
+2. Identify natural breakpoints for different node types
+3. Plan for failures with fallbacks and validation
+4. Balance automation with control through human touchpoints
+5. Visualize the flow to spot bottlenecks or unnecessary complexity
