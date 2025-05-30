@@ -42,7 +42,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **Multi-User Support** – Handles concurrent requests without significant performance degradation.
 * **Scalability** – Supports distributed inference across multiple GPUs or nodes.
 
-**Why vLLM?** Its architecture ensures that LLMaven can serve complex models to multiple users simultaneously, maintaining responsiveness and efficiency. ([vLLM Docs](https://docs.vllm.ai/)](https://docs.vllm.ai/))
+**Why vLLM?** Its architecture ensures that LLMaven can serve complex models to multiple users simultaneously, maintaining responsiveness and efficiency. ([vLLM Docs](https://docs.vllm.ai/))
 
 ### 2. **Neo4j: Graph Database with Vector Search**
 
