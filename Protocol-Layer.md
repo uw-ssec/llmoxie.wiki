@@ -1,7 +1,5 @@
 # 🌐 Protocol Layer (MCP & A2A)
 
-## Overview
-
 The Protocol Layer in **LLMaven** is the backbone that enables seamless communication, coordination, and interoperability among various AI agents and components. It ensures that agents can interact effectively, share context, and perform complex tasks collaboratively, all while maintaining security, scalability, and observability.
 
 ## 🧠 Core Protocols and Technologies
