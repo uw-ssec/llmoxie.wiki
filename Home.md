@@ -7,7 +7,7 @@ Built by the [Scientific Software Engineering Center (SSEC)](https://escience.wa
 ## 🚀 What Is LLMaven?
 
 LLMaven empowers research teams to:
-* Embed [agentic LLMs](Agents) into scientific workflows.
+* Embed agentic LLMs into scientific workflows.
 * Use structured communication protocols like MCP (Model Context Protocol) and A2A (Agent-to-Agent Protocol).
 * [Fine tuned models](Fine-tuning-use-cases) for scientific domains and research software engineering tasks.
 * Integrate retrieval-augmented generation (RAG) and evaluation strategies.
