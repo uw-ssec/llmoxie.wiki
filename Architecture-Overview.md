@@ -6,5 +6,5 @@ LLMaven is a cloud-native, multi-agent platform designed to orchestrate language
 * 🧩 [Agent System Design](Agent-System-Design)
 * 📡 [Protocol Layer (MCP & A2A)](Protocol-Layer)
 * 🧠 [LLM Layer](LLM-Layer)
-* 🗃️ [Memory & Storage Systems](Memory-and-Storage)
+* 🗃️ [Memory & Storage Systems](Memory-and-Storage-Systems)
 * ⚙️ [Infrastructure & Deployment](Infrastructure-and-Deployment)
