@@ -11,6 +11,77 @@ The Agent System is designed to:
 3. **Support structured, typed interactions** using the A2A Protocol.
 4. **Allow injection of new capabilities** via tools, memory, and plugins.
 5. **Maintain modularity and fault isolation** through containerized deployment.
+6. **Embrace graph-based thinking** as a foundational system design principle.
+
+## 🔮 Agents Are Just Graphs
+
+Viewing AI agents as **graphs** provides a powerful mental model for designing complex, modular systems. Each agent is composed of interconnected **nodes**, each with a specific role in the decision-making and task-execution process. This abstraction allows us to:
+
+* **Modularize functionality** for easier testing and maintenance
+* **Scale complexity** by connecting simple components
+* **Improve resilience** through explicit fallback and error-handling paths
+* **Enable transparency** by visualizing the flow of logic and information
+
+This graph-centric approach turns complexity into clarity and makes building, debugging, and extending agents dramatically easier.
+
+## 🧬 General Agent Node Types
+
+Each agent can be viewed as a directed graph of functional **node types**, each fulfilling a distinct responsibility:
+
+### 1. LLM Node
+
+* **Purpose:** Reasoning, generation, and decision-making
+* **Examples:** Planning, content generation, summarization
+* **Why it's useful:** Acts as the "brain" of the agent. Handles ambiguity, coordination, and generation.
+
+### 2. Tool Node
+
+* **Purpose:** Executes external tools or APIs
+* **Examples:** Web search, code execution, data queries (via MCPs)
+* **Why it's useful:** Extends agent capability beyond text, enabling real-world actions and integrations.
+
+### 3. Control Node
+
+* **Purpose:** Branching logic and deterministic rules
+* **Examples:** Routing flows, conditional logic, rule-based filtering
+* **Why it's useful:** Introduces predictability into otherwise flexible agent reasoning. Useful for business logic.
+
+### 4. Memory Node
+
+* **Purpose:** Handles state persistence and context recall
+* **Examples:** Short-term vector stores (Qdrant), long-term graphs (Neo4j), chat history
+* **Why it's useful:** Supports personalized, evolving interactions and persistent context.
+
+### 5. Guardrail Node
+
+* **Purpose:** Enforce constraints and validate outputs
+* **Examples:** Content moderation, safety filters, output format checkers
+* **Why it's useful:** Ensures outputs align with quality, safety, or compliance standards.
+
+### 6. Fallback Node
+
+* **Purpose:** Respond to errors or failures
+* **Examples:** Retry logic, default behaviors, escalation paths
+* **Why it's useful:** Ensures graceful degradation rather than crashing or halting on failure.
+
+### 7. User Input Node
+
+* **Purpose:** Incorporate human judgment
+* **Examples:** Confirmation dialogs, clarification prompts, manual approvals
+* **Why it's useful:** Adds accountability, improves safety, and enables nuanced decision-making where automation falls short.
+
+## 🏋️ Building with the Blueprint
+
+Designing agents as graphs allows for intentional planning and scalable complexity. Here's how to build with this model:
+
+1. **Start simple**: Begin with the core path from input to output, using only LLM + Tool + Guardrail.
+2. **Layer on complexity**: Add Control, Memory, and Fallback nodes as edge cases emerge.
+3. **Modularize breakpoints**: Turn repeated logic (e.g., filtering, validation) into shared node types.
+4. **Design for failure**: Assume every node might fail. Handle errors explicitly with Fallback logic.
+5. **Balance autonomy and oversight**: Use User Input nodes to govern critical decisions.
+6. **Visualize the flow**: Use node-graph diagrams to debug and explain behavior.
+
+By treating every agent as a graph of interoperable components, LLMaven ensures both flexibility and structure in its multi-agent system design.
 
 ## 🛀 Core Agent Roles
 
@@ -57,52 +128,6 @@ Each agent is a containerized microservice deployed via Helm + Kubernetes. All a
 * **Purpose:** Execute analysis pipelines and invoke user-defined logic.
 * **Function:** Connects to MCP Gateway, which dispatches calls to custom MCPs.
 * **Notes:** Enables users to write their own tools, maintaining extensibility.
-
-## 🧬 General Agent Node Types
-
-The internal design of each agent conforms to a common logic model built from 7 node types:
-
-### 1. LLM Node
-
-* **Purpose:** Central reasoning and generation.
-* **Examples:** Summarization, planning, natural language responses.
-* **Why It Matters:** Provides nondeterministic flexibility.
-
-### 2. Tool Node
-
-* **Purpose:** External actions and data retrieval.
-* **Examples:** API calls, database queries, code execution.
-* **Why It Matters:** Grounds the agent in executable logic.
-
-### 3. Control Node
-
-* **Purpose:** Rules, branching, and conditions.
-* **Examples:** Deterministic decision trees, filters, error routing.
-* **Why It Matters:** Ensures predictable, governed flows.
-
-### 4. Memory Node
-
-* **Purpose:** Short- and long-term memory.
-* **Examples:** Vector stores (short), Neo4j (long).
-* **Why It Matters:** Enables continuity and personalized results.
-
-### 5. Guardrail Node
-
-* **Purpose:** Safety and validation.
-* **Examples:** Format checkers, output filters.
-* **Why It Matters:** Provides safety guarantees.
-
-### 6. Fallback Node
-
-* **Purpose:** Failover handling.
-* **Examples:** Retry logic, escalation paths.
-* **Why It Matters:** Improves robustness under uncertainty.
-
-### 7. Human-in-the-Loop Node
-
-* **Purpose:** Incorporate user judgment.
-* **Examples:** Clarification requests, user approvals.
-* **Why It Matters:** Prevents over-automation in sensitive tasks.
 
 ## 🚀 Multi-Agent System Flow
 
