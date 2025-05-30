@@ -1,4 +1,4 @@
-# 🧰 LLMaven Agent System Design
+# 🧰 Agent System Design
 
 The Agent System in LLMaven is the backbone of its multi-agent architecture. It is designed to support flexible, intelligent orchestration of tasks across documentation, code, data, pipelines, and human-in-the-loop workflows. This page outlines the principles, structure, and logic behind the design of LLMaven's agents.
 
