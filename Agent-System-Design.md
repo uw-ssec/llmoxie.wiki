@@ -28,43 +28,43 @@ This graph-centric approach turns complexity into clarity and makes building, de
 
 Each agent can be viewed as a directed graph of functional **node types**, each fulfilling a distinct responsibility:
 
-### 1. LLM Node
+### 1. [LLM Node]()
 
 * **Purpose:** Reasoning, generation, and decision-making
 * **Examples:** Planning, content generation, summarization
 * **Why it's useful:** Acts as the "brain" of the agent. Handles ambiguity, coordination, and generation.
 
-### 2. Tool Node
+### 2. [Tool Node]()
 
 * **Purpose:** Executes external tools or APIs
 * **Examples:** Web search, code execution, data queries (via MCPs)
 * **Why it's useful:** Extends agent capability beyond text, enabling real-world actions and integrations.
 
-### 3. Control Node
+### 3. [Control Node]()
 
 * **Purpose:** Branching logic and deterministic rules
 * **Examples:** Routing flows, conditional logic, rule-based filtering
 * **Why it's useful:** Introduces predictability into otherwise flexible agent reasoning. Useful for business logic.
 
-### 4. Memory Node
+### 4. [Memory Node]()
 
 * **Purpose:** Handles state persistence and context recall
 * **Examples:** Short-term vector stores (Qdrant), long-term graphs (Neo4j), chat history
 * **Why it's useful:** Supports personalized, evolving interactions and persistent context.
 
-### 5. Guardrail Node
+### 5. [Guardrail Node]()
 
 * **Purpose:** Enforce constraints and validate outputs
 * **Examples:** Content moderation, safety filters, output format checkers
 * **Why it's useful:** Ensures outputs align with quality, safety, or compliance standards.
 
-### 6. Fallback Node
+### 6. [Fallback Node]()
 
 * **Purpose:** Respond to errors or failures
 * **Examples:** Retry logic, default behaviors, escalation paths
 * **Why it's useful:** Ensures graceful degradation rather than crashing or halting on failure.
 
-### 7. User Input Node
+### 7. [User Input Node]()
 
 * **Purpose:** Incorporate human judgment
 * **Examples:** Confirmation dialogs, clarification prompts, manual approvals
@@ -85,7 +85,7 @@ By treating every agent as a graph of interoperable components, LLMaven ensures 
 
 ## 🛀 Core Agent Roles
 
-Each agent is a containerized microservice deployed via Helm + Kubernetes. All agents speak a shared language through the **Agent-to-Agent Protocol (A2A)** and communicate via JSON-based message passing with schema validation.
+Each agent is a containerized microservice deployed via Helm + Kubernetes. All agents speak a shared language through the **[Agent-to-Agent Protocol (A2A)](https://google-a2a.github.io/A2A/)** and communicate via JSON-based message passing with schema validation.
 
 ### ✏️ Supervisor Agent
 
@@ -101,7 +101,7 @@ Each agent is a containerized microservice deployed via Helm + Kubernetes. All a
   * Graffiti MCP (temporal knowledge graph)
   * Cypher MCP (query execution)
   * Neo4j MCP (node/edge editing)
-* **Notes:** Maintains and updates a knowledge graph.
+* **Notes:** Maintains and updates a temporal knowledge graph.
 
 ### 💻 Coding Agent
 
@@ -119,7 +119,7 @@ Each agent is a containerized microservice deployed via Helm + Kubernetes. All a
 * **Function:** Interacts with MinIO, Azure Blob, or other sources via:
 
   * Azure MCP
-  * LocalStorage MCP
+  * MinIO MCP
   * (Future) AWS S3 MCP, GCP MCP
 * **Notes:** Provides data to other agents during analysis or synthesis.
 
