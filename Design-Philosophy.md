@@ -10,7 +10,7 @@ LLMaven is founded on **eight design principles** that guide every decision, fro
 
 LLMaven is a platform created for **researchers**, not for LLM novelty. Everything in the system starts from a question:
 
-> \_"What would a research software engineer need to accomplish their task?"
+> "What would a research software engineer need to accomplish their task?"
 
 From flexible UI integrations like OpenWebUI to human-in-the-loop features and output guardrails, every layer is meant to support scientific understanding, control, and trust.
 
