@@ -1,4 +1,4 @@
-# 🤖 LLM Layer and Plugins
+# 🤖 LLM Layer
 
 ## Overview
 
