@@ -1,4 +1,4 @@
-# 🧠 Memory and Storage
+# 🧠 Memory and Storage Systems
 
 LLMaven is designed to provide a robust, context-aware AI research assistant by integrating advanced memory and storage systems. This architecture combines temporal knowledge graphs, vector search, and both short-term and long-term memory mechanisms to enhance the capabilities of language models.
 
