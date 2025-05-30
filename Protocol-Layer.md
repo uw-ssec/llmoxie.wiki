@@ -28,7 +28,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **Context Sharing** – Ensures agents have the necessary background information for tasks.
 * **Standardized Interfaces** – Promotes consistency in how agents interact with external resources.
 
-**Why MCP?** MCP complements A2A by focusing on the resources and context agents require, enabling more informed and effective task execution. ([[Anthropic Model Context Protocol](https://modelcontextprotocol.io/introduction))
+**Why MCP?** MCP complements A2A by focusing on the resources and context agents require, enabling more informed and effective task execution. ([Anthropic Model Context Protocol](https://modelcontextprotocol.io/introduction))
 
 ## 🛠️ Supporting Infrastructure
 
@@ -42,7 +42,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **Multi-User Support** – Handles concurrent requests without significant performance degradation.
 * **Scalability** – Supports distributed inference across multiple GPUs or nodes.
 
-**Why vLLM?** Its architecture ensures that LLMaven can serve complex models to multiple users simultaneously, maintaining responsiveness and efficiency. ([[vLLM Docs](https://docs.vllm.ai/)](https://docs.vllm.ai/))
+**Why vLLM?** Its architecture ensures that LLMaven can serve complex models to multiple users simultaneously, maintaining responsiveness and efficiency. ([vLLM Docs](https://docs.vllm.ai/)](https://docs.vllm.ai/))
 
 ### 2. **Neo4j: Graph Database with Vector Search**
 
@@ -54,7 +54,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **Vector Search** – Supports similarity searches using embeddings.
 * **Cypher Query Language** – Provides expressive and efficient querying capabilities.
 
-**Why Neo4j?** Combining graph structures with vector search allows LLMaven to perform nuanced information retrieval, enhancing the system's reasoning capabilities. ([[Neo4j Labs](https://neo4j.com/labs/genai-ecosystem/vector-search/)](https://neo4j.com/labs/genai-ecosystem/vector-search/))
+**Why Neo4j?** Combining graph structures with vector search allows LLMaven to perform nuanced information retrieval, enhancing the system's reasoning capabilities. ([Neo4j Labs](https://neo4j.com/labs/genai-ecosystem/vector-search/))
 
 ### 3. **MinIO: S3-Compatible Object Storage**
 
@@ -66,7 +66,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **High Throughput** – Handles large volumes of data efficiently.
 * **Kubernetes Native** – Easily deployable in cloud-native environments.
 
-**Why MinIO?** Its compatibility and performance make it ideal for storing datasets, models, and other large files essential for LLMaven's operations. ([[MinIO Website](https://min.io/)](https://min.io/))
+**Why MinIO?** Its compatibility and performance make it ideal for storing datasets, models, and other large files essential for LLMaven's operations. ([MinIO Website](https://min.io/))
 
 ### 4. **Pydantic Logfire: Observability and Monitoring**
 
@@ -78,7 +78,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **OpenTelemetry Support** – Supports standardized observability practices.
 * **Developer-Friendly** – Designed for ease of use and quick setup.
 
-**Why Logfire?** It enables developers and researchers to monitor, debug, and optimize the behavior of agents within LLMaven effectively. ([[Logfire by Pydantic](https://ai.pydantic.dev/logfire/)](https://ai.pydantic.dev/logfire/))
+**Why Logfire?** It enables developers and researchers to monitor, debug, and optimize the behavior of agents within LLMaven effectively. ([Logfire by Pydantic](https://ai.pydantic.dev/logfire/))
 
 ## 🔗 Integration and Workflow
 
@@ -97,10 +97,10 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 
 ## 📚 Further Reading
 
-* [[Agent2Agent Protocol (A2A) Documentation](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
-* [[vLLM: High-Throughput and Memory-Efficient LLM Serving](https://docs.vllm.ai/)](https://docs.vllm.ai/)
-* [[Neo4j Vector Search Capabilities](https://neo4j.com/labs/genai-ecosystem/vector-search/)](https://neo4j.com/labs/genai-ecosystem/vector-search/)
-* [[MinIO: High-Performance Object Storage](https://min.io/)](https://min.io/)
-* [[Pydantic Logfire](https://ai.pydantic.dev/logfire/)](https://ai.pydantic.dev/logfire/)
+* [Agent2Agent Protocol (A2A) Documentation](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
+* [vLLM: High-Throughput and Memory-Efficient LLM Serving](https://docs.vllm.ai/)
+* [Neo4j Vector Search Capabilities](https://neo4j.com/labs/genai-ecosystem/vector-search/)
+* [MinIO: High-Performance Object Storage](https://min.io/)
+* [Pydantic Logfire](https://ai.pydantic.dev/logfire/)
 
 By integrating these protocols and technologies, **LLMaven** provides a robust, flexible, and efficient platform for AI-driven research and development—one that is as extensible as it is rigorous.
