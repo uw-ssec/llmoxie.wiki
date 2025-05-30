@@ -1,4 +1,4 @@
-# 🌐 LLMaven Protocol Layer
+# 🌐 Protocol Layer (MCP & A2A)
 
 ## Overview
 
