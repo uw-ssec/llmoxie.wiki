@@ -89,45 +89,48 @@ Each agent is a containerized microservice deployed via Helm + Kubernetes. All a
 
 ### ✏️ Supervisor Agent
 
-* **Purpose:** Planning and orchestration.
-* **Function:** Interprets user input, queries tool availability, and sequences sub-agents to complete tasks.
-* **Notes:** Central to coordinating multi-agent workflows.
+**Purpose:** Planning and orchestration.  
+**Function:** Interprets user input, queries tool availability, and sequences sub-agents to complete tasks.  
+**Notes:** Central to coordinating multi-agent workflows.
 
 ### 📖 Docs Agent
 
-* **Purpose:** Extract, structure, and reason over documentation and long-term memory.
-* **Function:** Interfaces with Neo4j using:
+**Purpose:** Extract, structure, and reason over documentation and long-term memory.  
+**Function:** Interfaces with Neo4j using:
 
   * Graffiti MCP (temporal knowledge graph)
   * Cypher MCP (query execution)
   * Neo4j MCP (node/edge editing)
-* **Notes:** Maintains and updates a temporal knowledge graph.
+
+**Notes:** Maintains and updates a temporal knowledge graph.
 
 ### 💻 Coding Agent
 
-* **Purpose:** Interact with GitHub repositories.
-* **Function:** Uses GitHub MCP to:
+**Purpose:** Interact with GitHub repositories.  
+**Function:** Uses GitHub MCP to:
 
   * Open/create issues
   * Evaluate pull requests
   * Modify code with context
-* **Notes:** Uses GitHub auth tokens passed from OpenWebUI.
+
+**Notes:** Uses GitHub auth tokens passed from OpenWebUI.
 
 ### 📊 Data Agent
 
-* **Purpose:** Manage internal and external data.
-* **Function:** Interacts with MinIO, Azure Blob, or other sources via:
+**Purpose:** Manage internal and external data.  
+**Function:** Interacts with MinIO, Azure Blob, or other sources via:
 
   * Azure MCP
   * MinIO MCP
   * (Future) AWS S3 MCP, GCP MCP
-* **Notes:** Provides data to other agents during analysis or synthesis.
+
+**Notes:** Provides data to other agents during analysis or synthesis.
 
 ### ⚙️ Pipeline Agent
 
-* **Purpose:** Execute analysis pipelines and invoke user-defined logic.
-* **Function:** Connects to MCP Gateway, which dispatches calls to custom MCPs.
-* **Notes:** Enables users to write their own tools, maintaining extensibility.
+**Purpose:** Execute analysis pipelines and invoke user-defined logic.  
+**Function:** Connects to MCP Gateway, which dispatches calls to custom MCPs.  
+**Notes:** Enables users to write their own tools, maintaining extensibility.
 
 ## 🚀 Multi-Agent System Flow
 
