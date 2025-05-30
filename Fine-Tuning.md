@@ -12,7 +12,7 @@ Research Software Engineering presents a unique set of challenges that generic m
 * Provide more accurate and context-aware outputs
 * Create agents that better reflect the values and patterns of RSE work
 
-We are in active [discussions](https://github.com/uw-ssec/llmaven/discussions/24) about the potential [use cases](Fine-Tuning:-Use-Cases) for maximizing impact.
+We are in active [discussions](https://github.com/uw-ssec/llmaven/discussions/24) about the potential [use cases](Fine-Tuning-Use-Cases) for maximizing impact.
 
 ## 🧪 Current Exploration and Planning
 
