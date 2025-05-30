@@ -29,8 +29,6 @@ LLMaven’s **PnP architecture** allows users to:
 
 Each agent operates independently and communicates via the **Model Context Protocol (MCP)**. This architecture enables rapid experimentation while maintaining guardrails.
 
----
-
 ## 🧠 Agent-Specific Model Recommendations
 
 Below is a breakdown of the core agents and recommended open-source models:
