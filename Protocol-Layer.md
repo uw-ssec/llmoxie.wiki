@@ -16,7 +16,7 @@ The Protocol Layer in **LLMaven** is the backbone that enables seamless communic
 * **Secure Communication** – Ensures encrypted and authenticated interactions.
 * **Interoperability** – Supports agents built on diverse frameworks and platforms.
 
-**Why A2A?** By adopting A2A, LLMaven promotes a modular and extensible architecture where agents can be developed independently yet work cohesively. ([[Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))
+**Why A2A?** By adopting A2A, LLMaven promotes a modular and extensible architecture where agents can be developed independently yet work cohesively. ([Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/))
 
 ### 2. Model Context Protocol (MCP)
 
