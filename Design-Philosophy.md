@@ -1,4 +1,4 @@
-# 🔍 LLMaven Design Philosophy
+# 🔍 Design Philosophy
 
 Welcome to the design philosophy for **LLMaven**—a platform (not just a framework) for building flexible, reproducible, and extensible multi-agent systems for research workflows. Built by and for research software engineers, LLMaven aims to bring intelligent tooling to the hands of scientists, developers, and institutions who demand rigor, transparency, and purpose.
 
